@@ -40,15 +40,5 @@ In the next sections we will delve into retrieving machine readable data quality
 
 Examples provided in this repository will help you check that these conditions are met. By doing these checks, you can be confident that a blank response is due to an absence of DQRs rather than a problem with the service or the way it is being called.
 
-# Section 1 Examples: Get DQR Time Ranges
-
-## R
-
-In this example, we want the output to include time ranges in seconds since 1970 (the ARM standard) and to return time ranges of incorrect data:
-```R
-URL <- 'http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varname=rh'
-```
-
-Second, use the excellent ‘httr’ package to make the request, check the status code, and parse the contents of the response:
-
-
+* [[Examples Using R]]
+* [[Home]]
