@@ -1,4 +1,4 @@
-# Mandatory vs Optional Parameters
+# Parameter Descriptions
 ## Mandatory
 The minimum inputs to the ARMDQR web service are simply a datastream and measurement name.  These mandatory parameters are:
 
@@ -18,7 +18,7 @@ Optional parameters, useful for customizing the response, are:
 |timeformat|armtime, YYYYMMDD.hhmmss|armtime|1|
 |sincetime|YYYYMMDD|19700101|1|
 
-### Detailed Parameter Descriptions
+### Optional Parameter Descriptions
 
 **dqrfields** are returned in the same order as specified. These fields correspond to the fields stored in a DQR.
 
