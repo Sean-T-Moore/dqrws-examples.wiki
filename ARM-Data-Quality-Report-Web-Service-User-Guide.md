@@ -30,3 +30,24 @@ http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varname=rh&ti
 20050909.113200|20050909.133200|D050912.2
 </pre>
 
+# Automated Query
+
+We will now delve into some examples for retrieving machine readable data quality information using web queries from several popular programming languages. Full documentation of the web service can be found in an Appendix. These examples convey the basic techniques in performing a query and parsing the simple delimited response. For fully unattended code, it is advisable to check error codes from all connection attempts to ensure that:
+
+* web service host is reachable (no network issues)
+* valid parameters were passed
+* web service and associated database is up and running
+
+Examples provided in this repository will help you check that these conditions are met. By doing these checks, you can be confident that a blank response is due to an absence of DQRs rather than a problem with the service or the way it is being called.
+
+# Section 1 Examples: Get DQR Time Ranges
+
+## R
+
+In this example, we want the output to include time ranges in seconds since 1970 (the ARM standard) and to return time ranges of incorrect data:
+
+`URL <- 'http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varname=rh'`
+
+Second, use the excellent ‘httr’ package to make the request, check the status code, and parse the contents of the response:
+
+
