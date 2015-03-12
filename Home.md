@@ -9,5 +9,5 @@
 * [[Examples Using Matlab]]
 
 ## Appendices 
-* [[Mandatory vs Optional Parameters]]
+* [[Parameter Descriptions]]
 * [[DQR Details Web Service]]
