@@ -1,4 +1,4 @@
-# Getting DQR Time Ranges
+## Getting DQR Time Ranges
 In order to fetch DQR Time Ranges using Python, the following code could be used:
 
 ```python
