@@ -10,5 +10,4 @@
 
 ## Appendices 
 * [[Mandatory vs Optional Parameters]]
-* [[Detailed Parameter Descriptions]]
 * [[DQR Details Web Service]]
