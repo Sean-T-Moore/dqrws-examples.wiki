@@ -1,4 +1,5 @@
 # Examples Using IDL
+## Get DQR Time Ranges
 
 ```IDL
 ; create a new URL object
@@ -12,7 +13,7 @@ url = 'http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varnam
 response = oUrl->Get(url=url, /STRING_ARRAY)
 ```
 
-To print the response, we can use:
+## Print DQR Time Ranges
 ```IDL
 for i=0, n_elements(response)-1 do print, response[i]
 ```
@@ -23,3 +24,23 @@ for i=0, n_elements(response)-1 do print, response[i]
 1033644000|1033651200
 1126265520|1126272720
 </pre>
+
+## Filter Data based on DQRs
+Here we use an IDL procedure called get_dqr_timeranges, available in the github [dqrws-examples](https://github.com/Sean-T-Moore/dqrws-examples) repository.
+
+Time data is assumed to be in an array called ‘timedata’ and variable data is assumed to be in an array called ‘vardata’
+
+```IDL
+get_dqr_timeranges,$
+    datastream=’sgplssondeC1.c1’,varname=’rh’,$
+    searchmetric=’incorrect’,starttime=starttime,endtime=endtime,nranges=nranges
+
+dqr_indexes = []
+FOR ii=0, nranges-1 DO BEGIN
+    dqr_indexes = [dqr_indexes, WHERE(timedata GE starttime[ii] AND $
+    timedata LE endtime[ii], /NULL)]
+ENDFOR 
+IF N_ELEMENTS(dqr_indexes) GT 0 THEN $
+    dqr_indexes = dqr_indexes[UNIQ(dqr_indexes, SORT(dqr_indexes))]
+PRINT, vardata[dqr_indexes]
+```
