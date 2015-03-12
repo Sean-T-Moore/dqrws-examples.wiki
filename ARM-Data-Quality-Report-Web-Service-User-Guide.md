@@ -1,7 +1,7 @@
-# Overview
+# Introduction
 Data quality issues are often found some time after data is collected, ingested, archived and then delivered to an end user. The Data Quality Report (DQR) web service allows a user application to automatically query the DQR database in order to retrieve the most up-to-date information regarding the quality of their data holdings. The service returns a list of time blocks (start/end time pairs) that delineate when a user should not use or should be suspicious of their ARM data. Optionally, additional information about the DQR responsible for the time blocks in the report can be returned. This might include the DQR identifier string and the subject details.
 
-# Build the Query
+## Build the Query
 Generate a URL with the datastream and variable names encoded as parameters to the webservice.
 For example, to search for DQRs affecting the datastream **sgplssondeC1.c1** and the variable **rh**, use this URL:
 
@@ -16,7 +16,7 @@ When submitted, you will see output something like this:
 1126265520|1126272720
 </pre>
 
-The defaut is a list of start and end times in seconds since Jan-1-1970, the same time units used in ARM data files. You can specify exactly the type of DQR information you would like returned, the time format, and whether you are interested in known incorrect (aka red), suspicious (aka yellow), or both types of DQR.
+The default is a list of start and end times in seconds since Jan-1-1970, the same time units used in ARM data files. You can specify exactly the type of DQR information you would like returned, the time format, and whether you are interested in known incorrect (aka red), suspicious (aka yellow), or both types of DQR.
 
 For example, if you would like to see the DQR id and prefer to see time as encoded in ARM filenames instead, add the dqrfields and timeformat parameters to the URL as so:
 
@@ -30,9 +30,9 @@ http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varname=rh&ti
 20050909.113200|20050909.133200|D050912.2
 </pre>
 
-# Automated Query
+## Automated Query
 
-We will now delve into some examples for retrieving machine readable data quality information using web queries from several popular programming languages. Full documentation of the web service can be found in an Appendix. These examples convey the basic techniques in performing a query and parsing the simple delimited response. For fully unattended code, it is advisable to check error codes from all connection attempts to ensure that:
+In the next sections we will delve into retrieving machine readable data quality information using web queries from several popular programming languages. Full documentation of the web service can be found in an Appendix. These examples convey the basic techniques in performing a query and parsing the simple delimited response. For fully unattended code, it is advisable to check error codes from all connection attempts to ensure that:
 
 * web service host is reachable (no network issues)
 * valid parameters were passed
@@ -45,8 +45,9 @@ Examples provided in this repository will help you check that these conditions a
 ## R
 
 In this example, we want the output to include time ranges in seconds since 1970 (the ARM standard) and to return time ranges of incorrect data:
-
-`URL <- 'http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varname=rh'`
+```R
+URL <- 'http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varname=rh'
+```
 
 Second, use the excellent ‘httr’ package to make the request, check the status code, and parse the contents of the response:
 
