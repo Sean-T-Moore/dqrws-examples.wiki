@@ -4,3 +4,4 @@
 * [[Examples Using Python]]
 * [[Examples Using IDL]]
 * [[Examples Using PERL]]
+* [[Examples Using Matlab]]
