@@ -40,5 +40,4 @@ In the next sections we will delve into retrieving machine readable data quality
 
 Examples provided in this repository will help you check that these conditions are met. By doing these checks, you can be confident that a blank response is due to an absence of DQRs rather than a problem with the service or the way it is being called.
 
-* [[Examples Using R]]
-* [[Home]]
+[[Examples Using R]]
