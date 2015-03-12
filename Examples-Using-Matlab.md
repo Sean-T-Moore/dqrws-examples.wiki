@@ -15,7 +15,6 @@ response = response(1:match_indexes(end)-1);
 % split response into a cell array on remaining \r\n
 response = regexp(response, '\r\n', 'split');
 
-
 % create array to store final start time and end time records
 records = [];
 
