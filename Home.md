@@ -5,3 +5,5 @@
 * [[Examples Using IDL]]
 * [[Examples Using PERL]]
 * [[Examples Using Matlab]]
+
+* [[DQR Details Web Service]]
