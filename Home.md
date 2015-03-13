@@ -10,4 +10,4 @@
 
 ## Appendices 
 * [[Parameter Descriptions]]
-* [[DQR Details Web Service]]
+* [[DQR Details]]
