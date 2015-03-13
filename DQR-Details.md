@@ -1,4 +1,4 @@
-# DQR Details Web Service
+# DQR Details
 You can use the PIFCARDQR2 web service to get the full details about a particular DQR. Just supply the DQR id to the ‘id’ parameter. For example, here we get details for DQR D020909.1:
 
 https://www.db.arm.gov/cgi-bin/PIFCARDQR2/browse/GetID.pl?id=D020909.1
