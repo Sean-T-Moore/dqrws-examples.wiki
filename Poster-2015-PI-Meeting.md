@@ -1,0 +1,10 @@
+# Machine-Readable Data Quality Reports
+Thank you for viewing our poster! If you try the web service, please let us know your experience so we can continue to enhance the service and the documentation. If you need any help getting started, please let us know. Watch this space for more code examples as they are developed.
+
+## Poster References
+* [Web Service User Guide with Code Examples in Various Languages](Home)
+* [Source Code for Useful Routines that use the Web Service](https://github.com/Sean-T-Moore/dqrws-examples)
+
+## Contacts
+* Sean Moore (sean.moore@arm.gov)
+* Ken Kehoe (kkehoe@ou.edu)
