@@ -23,4 +23,3 @@ if response.getcode() == 200:
     timeblocks.append(line.decode().replace('\r\n','').split('|'))
 ```        
 
-The above code has been turned into the function named **get_dqr_timeranges** and can be found in https://github.com/Sean-T-Moore/dqrws-examples/python3_dqr_functions.py
