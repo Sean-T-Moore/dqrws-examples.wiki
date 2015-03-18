@@ -32,7 +32,7 @@ http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varname=rh&ti
 
 ## Automated Query
 
-In the next sections we will delve into retrieving machine readable data quality information using web queries from several popular programming languages. Full documentation of the web service can be found in an Appendix. These examples convey the basic techniques in performing a query and parsing the simple delimited response. For fully unattended code, it is advisable to check error codes from all connection attempts to ensure that:
+In the next sections we will delve into retrieving machine readable data quality information using web queries from several popular programming languages. Full documentation of the web service options can be found in [[Parameter Descriptions]]. These examples convey the basic techniques in performing a query and parsing the simple delimited response. For fully unattended code, it is advisable to check error codes from all connection attempts to ensure that:
 
 * web service host is reachable (no network issues)
 * valid parameters were passed
