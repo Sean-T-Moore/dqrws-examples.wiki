@@ -3,6 +3,7 @@ Thank you for viewing our poster! If you try the web service, please let us know
 
 ## Poster References
 * [Web Service User Guide with Code Examples in Various Languages](Home)
+* [ARM Archive Web Service Landing Page](http://www.archive.arm.gov/dqrws/)
 * [Source Code for Useful Routines that use the Web Service](https://github.com/Sean-T-Moore/dqrws-examples)
 
 ## Contacts
