@@ -5,7 +5,7 @@ use LWP::Simple;
 $URL = "http://www.archive.arm.gov/dqrws/ARMDQR?datastream=sgplssondeC1.c1&varname=rh";
 $response=get($URL);
 ```
-To print the respone:
+To print the response:
 ```Perl
 print "$response\n";
 ```
