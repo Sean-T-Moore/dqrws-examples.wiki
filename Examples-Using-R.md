@@ -18,7 +18,7 @@ Here we exit if the status code is anything but 'success'. This is done with the
 
 ## Parsing and Printing the DQR timeblocks
 ```R
-timeblocks <- content(response,type="text/csv", header=FALSE, sep="|")
+timeblocks <- read.csv(URL, header=FALSE, sep="|")
 print(timeblocks) 
 ```
 The resulting timeblocks dataframe will look something like this when printed:
