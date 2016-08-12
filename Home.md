@@ -11,5 +11,5 @@
 
 ## Appendices 
 * [[Parameter Descriptions]]
-* [[Error Codes]]
+* [[Status Codes]]
 * [[DQR Details]]
